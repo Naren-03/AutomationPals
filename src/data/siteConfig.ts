@@ -89,7 +89,7 @@ export interface TeamMemberItem {
 export const siteConfig = {
   brand: {
     name: 'AutomationPals',
-    logoUrl: '/assets/aistudio/IMG-20261207-WA0005_b358dce6.jpg',
+    logoUrl: '/assets/images/automationpals-logo.jpg',
     shortDescription:
       'An AI automation startup building practical AI agents and n8n workflows that help growing businesses work smarter.',
     copyrightYear: new Date().getFullYear(),
@@ -578,7 +578,7 @@ export const siteConfig = {
         name: 'Dhiraj',
         role: 'Backend & Workflow Automation',
         initials: 'DH',
-        imageUrl: '/assets/aistudio/Dhiraj_58ff26ea.png',
+        imageUrl: '/assets/images/team-dhiraj.png',
         background:
           'Specializes in backend engineering, REST APIs, and structured n8n workflow architecture. Builds reliable pipelines and fault-tolerant system integrations that keep operations running smoothly.',
         focus: 'Backend Systems · n8n · APIs',
@@ -588,7 +588,7 @@ export const siteConfig = {
         name: 'Naren',
         role: 'Backend & Workflow Automation',
         initials: 'NA',
-        imageUrl: '/assets/aistudio/01_91f1cc5f.png',
+        imageUrl: '/assets/images/team-naren.png',
         background:
           'Focuses on AI agent development, voice automation, and Python-backed orchestration. Connects language models, cloud telephony, and everyday business tools into cohesive automated workflows.',
         focus: 'AI Agents · Voice AI · Python',
@@ -598,7 +598,7 @@ export const siteConfig = {
         name: 'Ketan',
         role: 'Backend & Workflow Automation',
         initials: 'KE',
-        imageUrl: '/assets/aistudio/IMG-20261208-WA0002_b7393439.jpg',
+        imageUrl: '/assets/images/team-ketan.jpg',
         background:
           'Works on event-driven webhooks, database synchronization, and third-party tool integrations. Ensures workflows handle real-world edge cases cleanly and scale reliably as teams grow.',
         focus: 'Webhooks · SQL · Integrations',
