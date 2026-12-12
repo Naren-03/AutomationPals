@@ -1,0 +1,107 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Theme 3 Dual-Pattern (Light Mode): Deep Graphite & Electric Violet */
+  --color-brand-canvas: #ffffff;
+  --color-brand-surface: #f9fafb;
+  --color-brand-elevated: #ffffff;
+  --color-brand-border: #e4e4e7;
+  --color-brand-border-subtle: #f4f4f5;
+  --color-brand-border-strong: #d4d4d8;
+  --color-brand-ink: #09090b;
+  --color-brand-body: #52525b;
+  --color-brand-muted: #71717a;
+  --color-brand-accent: #6d28d9;
+  --color-brand-accent-hover: #5b21b6;
+  --color-brand-accent-end: #2563eb;
+  --color-brand-accent-end-hover: #1d4ed8;
+  --color-brand-kicker: #6d28d9;
+  --color-brand-flow-start: #7c3aed;
+  --color-brand-flow-end: #2563eb;
+  --color-brand-accent-soft: #c4b5fd;
+  --color-brand-accent-tint: #f5f3ff;
+  --color-brand-grid-dot: #cbd5e1;
+  --color-brand-grid-line: rgba(9, 9, 11, 0.045);
+  --color-brand-connector: #d4d4d8;
+}
+
+/* Theme 3 Dual-Pattern (Dark Mode): Obsidian Graphite & Electric Violet */
+.dark {
+  --color-brand-canvas: #09090b;
+  --color-brand-surface: #111116;
+  --color-brand-elevated: #18181f;
+  --color-brand-border: #27272a;
+  --color-brand-border-subtle: #1f1f27;
+  --color-brand-border-strong: #3f3f46;
+  --color-brand-ink: #fafafa;
+  --color-brand-body: #a1a1aa;
+  --color-brand-muted: #a1a1aa;
+  --color-brand-accent: #7c3aed;
+  --color-brand-accent-hover: #6d28d9;
+  --color-brand-accent-end: #2563eb;
+  --color-brand-accent-end-hover: #1d4ed8;
+  --color-brand-kicker: #a78bfa;
+  --color-brand-flow-start: #8b5cf6;
+  --color-brand-flow-end: #3b82f6;
+  --color-brand-accent-soft: #6d28d9;
+  --color-brand-accent-tint: #1e1633;
+  --color-brand-grid-dot: #27272a;
+  --color-brand-grid-line: rgba(250, 250, 250, 0.045);
+  --color-brand-connector: #3f3f46;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-brand-ink);
+    background-color: var(--color-brand-canvas);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.bg-subtle-grid {
+  background-image:
+    linear-gradient(to right, var(--color-brand-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-brand-grid-line) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@keyframes flow-dash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.animate-flow-dash {
+  stroke-dasharray: 6 6;
+  animation: flow-dash 1.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-flow-dash {
+    animation: none;
+  }
+}

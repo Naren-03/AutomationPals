@@ -1,0 +1,6 @@
+{
+  "name": "Relayline — AI Agents & n8n Business Automation",
+  "description": "AI automation studio building practical AI agents and n8n workflows to streamline business operations and connect your tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
